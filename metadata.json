@@ -1,0 +1,6 @@
+{
+  "name": "TripBite — บันทึกเที่ยว กิน จ่าย ส่วนตัว",
+  "description": "เว็บแอปพลิเคชัน Mobile-First (PWA) สำหรับบันทึกการเดินทาง โภชนาการ (แคลอรี่/โปรตีน) และค่าใช้จ่าย จัดเก็บข้อมูล 100% บน Google Drive & Sheets ส่วนตัวพร้อมโหมดออฟไลน์",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
